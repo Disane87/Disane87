@@ -28,7 +28,7 @@ If you want to join my lovely community and/or in need for some support, just he
 <!-- PROJECTS:START -->
 ## 🛠️ My Recent Projects
 
-_Auto-updated daily — last refresh: 2026-12-18_
+_Auto-updated daily — last refresh: 2026-12-19_
 
 ### [🐍 spoolman-homeassistant](https://github.com/Disane87/spoolman-homeassistant)
 Spoolman home assistant integration 🏠
@@ -36,23 +36,23 @@ Spoolman home assistant integration 🏠
 - **Topics:** 3dprint, 3dprinting, homeassistant, integration, klipper, spoolman
 - ⭐ 273 · 🍴 26 · last push 2026-12-17
 
+### [🟦 scrape-dojo](https://github.com/Disane87/scrape-dojo)
+🥷 Master the art of web scraping with JSON-powered workflows  Define scrapes declaratively · Template everything · Run and monitor in style
+- **Language:** TypeScript
+- **Topics:** angular, astro, automation, browser-automation, docker, dojo
+- ⭐ 23 · 🍴 3 · last push 2026-12-14
+
 ### [🟦 spoolman-mcp](https://github.com/Disane87/spoolman-mcp)
 MCP Server for Spoolman — manage your 3D printer filament inventory through AI assistants
 - **Language:** TypeScript
 - **Topics:** 3d-printing, ai, claude, filament, mcp, mcp-server
 - ⭐ 23 · 🍴 4 · last push 2026-08-15
 
-### [🟦 scrape-dojo](https://github.com/Disane87/scrape-dojo)
-🥷 Master the art of web scraping with JSON-powered workflows  Define scrapes declaratively · Template everything · Run and monitor in style
-- **Language:** TypeScript
-- **Topics:** angular, astro, automation, browser-automation, docker, dojo
-- ⭐ 22 · 🍴 3 · last push 2026-12-14
-
 ### [💚 spoolman-filament-swatch](https://github.com/Disane87/spoolman-filament-swatch)
 This is a beautiful, interactive filament color browser for Spoolman. Think of it as your personal filament showroom - browse colors, filter by material, vendor, location, and find that perfect filament for your next print! 🖨️✨
 - **Language:** Vue
 - **Topics:** 3d-printing, color-management, color-swatch, colors, filament, palette-colors
-- ⭐ 14 · 🍴 3 · last push 2026-12-17
+- ⭐ 14 · 🍴 3 · last push 2026-12-18
 
 ### [🐍 Spoolman-filament-extractor](https://github.com/Disane87/Spoolman-filament-extractor)
 Extract your filaments from Spoolman to be compatible with SpoolmanDB 🎉
@@ -64,7 +64,7 @@ Extract your filaments from Spoolman to be compatible with SpoolmanDB 🎉
 Comfortable meal planning with grocy 🥗
 - **Language:** TypeScript
 - **Topics:** angular, grocy, meal-planner, rxjs, tailwindcss
-- ⭐ 5 · 🍴 2 · last push 2026-11-27
+- ⭐ 5 · 🍴 3 · last push 2026-11-27
 
 <!-- PROJECTS:END -->
 
